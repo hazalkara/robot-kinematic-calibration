@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Bu çalışmayı kullanırsanız lütfen aşağıdaki şekilde atıf yapın."
+title: "Öğrenme Tabanlı (YSA + Diferansiyel Evrim) Parametre Optimizasyonu ile Endüstriyel Robot Kolların Kinematik Kalibrasyonu"
+authors:
+  - family-names: "Kara"
+    given-names: "Hazal"
+date-released: 2026-07-13
+url: "https://github.com/hazalkara/robot-kinematic-calibration"
+keywords:
+  - kinematic calibration
+  - industrial robot
+  - artificial neural network
+  - differential evolution
+  - Denavit-Hartenberg
+  - UR5
+preferred-citation:
+  type: thesis
+  thesis-type: "Yüksek Lisans Tezi"
+  title: "Öğrenme Tabanlı (YSA + Diferansiyel Evrim) Parametre Optimizasyonu ile Endüstriyel Robot Kolların Kinematik Kalibrasyonu"
+  authors:
+    - family-names: "Kara"
+      given-names: "Hazal"
+  institution:
+    name: "Ondokuz Mayıs Üniversitesi"
+    city: "Samsun"
+    country: "TR"
+  year: 2026
+  notes: "YÖK Ulusal Tez Merkezi, Tez No: 1034222. Danışman: Dr. Öğr. Üyesi İdris Sancaktar"
+references:
+  - type: conference-paper
+    title: "Reduction of Forward Kinematic Errors Arising from Nominal DH Parameters of a 6-Axis Robotic Arm Using Artificial Neural Networks"
+    authors:
+      - family-names: "Kara"
+        given-names: "Hazal"
+      - family-names: "Sancaktar"
+        given-names: "İdris"
+    collection-title: "18th International İstanbul Scientific Research Congress Proceedings Book - Volume 3"
+    isbn: "978-9952-610-19-2"
+    doi: "10.30546/19023.978-9952-610-19-2.2025.5114"
+    year: 2025
