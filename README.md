@@ -52,25 +52,3 @@ Bu çalışma, TÜBİTAK 1501 programı kapsamında desteklenen 3240668 numaral�
 Tezin tam metnine [YÖK Ulusal Tez Merkezi](https://tez.yok.gov.tr/UlusalTezMerkezi/) üzerinden **1034222** numarasıyla erişilebilir.
 
 **İlgili yayın:** Kara, H., & Sancaktar, İ. (2025). *Reduction of Forward Kinematic Errors Arising from Nominal DH Parameters of a 6-Axis Robotic Arm Using Artificial Neural Networks.* 18th International İstanbul Scientific Research Congress Proceedings Book, Vol. 3. ISBN: 978-9952-610-19-2. [https://doi.org/10.30546/19023.978-9952-610-19-2.2025.5114](https://doi.org/10.30546/19023.978-9952-610-19-2.2025.5114)
-
-```bibtex
-@mastersthesis{kara2026kinematik,
-  author  = {Kara, Hazal},
-  title   = {{\"O}{\u{g}}renme Tabanl{\i} (YSA + Diferansiyel Evrim) Parametre Optimizasyonu ile End{\"u}striyel Robot Kollar{\i}n Kinematik Kalibrasyonu},
-  school  = {Ondokuz May{\i}s {\"U}niversitesi, Lisans{\"u}st{\"u} E{\u{g}}itim Enstit{\"u}s{\"u}},
-  address = {Samsun, T{\"u}rkiye},
-  year    = {2026},
-  type    = {Y{\"u}ksek Lisans Tezi},
-  note    = {YÖK Ulusal Tez Merkezi, Tez No: 1034222}
-}
-
-@inproceedings{kara2025reduction,
-  author    = {Kara, Hazal and Sancaktar, {\.I}dris},
-  title     = {Reduction of Forward Kinematic Errors Arising from Nominal {DH} Parameters of a 6-Axis Robotic Arm Using Artificial Neural Networks},
-  booktitle = {18th International {\.I}stanbul Scientific Research Congress Proceedings Book},
-  volume    = {3},
-  year      = {2025},
-  isbn      = {978-9952-610-19-2},
-  doi       = {10.30546/19023.978-9952-610-19-2.2025.5114}
-}
-```
